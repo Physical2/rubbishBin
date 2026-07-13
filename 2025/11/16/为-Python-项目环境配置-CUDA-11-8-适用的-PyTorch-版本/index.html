@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/rubbishBin/css/custom.css">
+  
+    
+      <title>
+        
+          为 Python 项目环境配置 CUDA 11.8 适用的 PyTorch 版本 | 
+              rubbishBin&#39;s world
+      </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+      <meta name="description" content="又滚来浪费时间乐。。。今天 xha 的风，，巨大无比，冬天又来了…… Condition需要显卡跑深度学习（YOLO）项目（本机显卡版本 - CUDA 11.8 1nvcc --version 检测现有环境中是否能检测到 GPU12345# checkGPU.py import torchprint(torch.cuda.is_available())  # 检查是否能使用 CUDAprint(t">
+<meta property="og:type" content="article">
+<meta property="og:title" content="为 Python 项目环境配置 CUDA 11.8 适用的 PyTorch 版本">
+<meta property="og:url" content="https://physical2.github.io/rubbishBin/2025/11/16/%E4%B8%BA-Python-%E9%A1%B9%E7%9B%AE%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE-CUDA-11-8-%E9%80%82%E7%94%A8%E7%9A%84-PyTorch-%E7%89%88%E6%9C%AC/index.html">
+<meta property="og:site_name" content="rubbishBin&#39;s world">
+<meta property="og:description" content="又滚来浪费时间乐。。。今天 xha 的风，，巨大无比，冬天又来了…… Condition需要显卡跑深度学习（YOLO）项目（本机显卡版本 - CUDA 11.8 1nvcc --version 检测现有环境中是否能检测到 GPU12345# checkGPU.py import torchprint(torch.cuda.is_available())  # 检查是否能使用 CUDAprint(t">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2025-11-16T13:01:48.000Z">
+<meta property="article:modified_time" content="2026-07-13T08:55:12.161Z">
+<meta property="article:author" content="rubbishBin">
+<meta name="twitter:card" content="summary">
+        
+              <link rel="alternate" href="/rubbishBin/atom.xml" title="rubbishBin's world" type="application/atom+xml">
+                
+                  
+                    <link rel="shortcut icon" href="/rubbishBin/favicon.png">
+                      
+                        
+                              
+<link rel="stylesheet" href="/rubbishBin/css/style.css">
+
+                                
+                                  
+<link rel="stylesheet" href="/rubbishBin/fancybox/jquery.fancybox.min.css">
+
+                                    
+                                      
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/rubbishBin/" id="logo">rubbishBin&#39;s world</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/rubbishBin/" id="subtitle">selfSaving</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/rubbishBin/">Home</a>
+        
+          <a class="main-nav-link" href="/rubbishBin/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/rubbishBin/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://Physical2.github.io/rubbishBin"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-为-Python-项目环境配置-CUDA-11-8-适用的-PyTorch-版本" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/rubbishBin/2025/11/16/%E4%B8%BA-Python-%E9%A1%B9%E7%9B%AE%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE-CUDA-11-8-%E9%80%82%E7%94%A8%E7%9A%84-PyTorch-%E7%89%88%E6%9C%AC/" class="article-date">
+  <time class="dt-published" datetime="2025-11-16T13:01:48.000Z" itemprop="datePublished">2025-11-16</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      为 Python 项目环境配置 CUDA 11.8 适用的 PyTorch 版本
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h3 id="又滚来浪费时间乐。。。今天-xha-的风，，巨大无比，冬天又来了……"><a href="#又滚来浪费时间乐。。。今天-xha-的风，，巨大无比，冬天又来了……" class="headerlink" title="又滚来浪费时间乐。。。今天 xha 的风，，巨大无比，冬天又来了……"></a>又滚来浪费时间乐。。。今天 xha 的风，，巨大无比，冬天又来了……</h3><hr>
+<h2 id="Condition"><a href="#Condition" class="headerlink" title="Condition"></a>Condition</h2><p>需要显卡跑深度学习（YOLO）项目（本机显卡版本 - CUDA 11.8</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">nvcc <span class="literal">--version</span></span><br></pre></td></tr></table></figure>
+<h3 id="检测现有环境中是否能检测到-GPU"><a href="#检测现有环境中是否能检测到-GPU" class="headerlink" title="检测现有环境中是否能检测到 GPU"></a>检测现有环境中是否能检测到 GPU</h3><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># checkGPU.py </span></span><br><span class="line"><span class="keyword">import</span> torch</span><br><span class="line"><span class="built_in">print</span>(torch.cuda.is_available())  <span class="comment"># 检查是否能使用 CUDA</span></span><br><span class="line"><span class="built_in">print</span>(torch.cuda.device_count())  <span class="comment"># 查看可用的 GPU 数量</span></span><br><span class="line"><span class="built_in">print</span>(torch.cuda.get_device_name(<span class="number">0</span>))  <span class="comment"># 查看第一个 GPU 的名称</span></span><br></pre></td></tr></table></figure>
+<ul>
+<li><strong>False</strong> 检测不到，往下走</li>
+<li><strong>True</strong> 可以检测到，完成（也作为最后完成的检测标准</li>
+</ul>
+<h3 id="如果现有环境中已有相关包，先删除（Torch-TorchVision-等"><a href="#如果现有环境中已有相关包，先删除（Torch-TorchVision-等" class="headerlink" title="如果现有环境中已有相关包，先删除（Torch TorchVision 等"></a>如果现有环境中已有相关包，先删除（Torch TorchVision 等</h3><figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip uninstall torch torchvision torchaudio</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装指定版本"><a href="#安装指定版本" class="headerlink" title="安装指定版本"></a>安装指定版本</h3><figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip install torch torchvision <span class="literal">--extra-index-url</span> https://download.pytorch.org/whl/cu118</span><br></pre></td></tr></table></figure>
+<p>安装完成后检查现有 Torch 版本</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip show torch</span><br></pre></td></tr></table></figure>
+<p><em>会出现形如下方版本（重点关注 Version: 2.5.0+cu118）</em><br>再运行 checkGPU.py 检查一下</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">(D:\self_envs\condaEnvs\ODs) <span class="built_in">PS</span> D:\self_OD&gt; pip show torch                            </span><br><span class="line">Name: torch</span><br><span class="line">Version: <span class="number">2.5</span>.<span class="number">0</span>+cu118</span><br><span class="line">…………</span><br></pre></td></tr></table></figure>
+
+<h2 id="End"><a href="#End" class="headerlink" title="End"></a>End</h2><p><em>2333 没什么感想，很久记的了，当时想有网站的 idea 贼强（）<br>也不知道当时会不会想到现在的我<br>我好像在做一些弥补自己的事情，但是好像并没有什么用，，<br>又一年要过去了<br>在听《朋友请听好》，写到这听到何老师说，先去做，有问题再解决问题，when can I do this</em></p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://physical2.github.io/rubbishBin/2025/11/16/%E4%B8%BA-Python-%E9%A1%B9%E7%9B%AE%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE-CUDA-11-8-%E9%80%82%E7%94%A8%E7%9A%84-PyTorch-%E7%89%88%E6%9C%AC/" data-id="cmrj6euuk000cm0urgio7fekg" data-title="为 Python 项目环境配置 CUDA 11.8 适用的 PyTorch 版本" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/rubbishBin/2025/11/24/Git-Use/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          Git Use
+        
+      </div>
+    </a>
+  
+  
+    <a href="/rubbishBin/2025/10/13/%E8%BD%AF%E6%B5%8B%E5%85%A5%E9%97%A8/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">软测入门</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/rubbishBin/tags/Blog/" rel="tag">Blog</a></li><li class="tag-list-item"><a class="tag-list-link" href="/rubbishBin/tags/Hexo/" rel="tag">Hexo</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/rubbishBin/tags/Blog/" style="font-size: 10px;">Blog</a> <a href="/rubbishBin/tags/Hexo/" style="font-size: 10px;">Hexo</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2026/07/">七月 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/12/">十二月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/11/">十一月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/10/">十月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/09/">九月 2025</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/rubbishBin/2026/07/13/hello-world/">Hello World</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/08/Hexo-s-Themes-Use/">Hexo&#39;s Themes Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Conda-Use/">Conda Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Computer-Use/">Computer Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Python-Q-A/">Python Q&amp;A</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 rubbishBin<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/rubbishBin/" class="mobile-nav-link">Home</a>
+  
+    <a href="/rubbishBin/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/rubbishBin/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/rubbishBin/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/rubbishBin/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>

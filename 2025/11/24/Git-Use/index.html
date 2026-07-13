@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/rubbishBin/css/custom.css">
+  
+    
+      <title>
+        
+          Git Use | 
+              rubbishBin&#39;s world
+      </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+      <meta name="description" content="Git 备忘录 健忘患者 &gt;_&lt;  常用工作流 - 拉取 &amp; 合并 &amp; 上传注：&nbsp;&nbsp;写本地前&nbsp;&nbsp;先看远程仓库更新没有……&nbsp;“远程仓库” 默认包括 fork 后的上游仓库 &amp; master 分支 直接拉取 &#x3D; 远程仓库有更新 + 本地无改动1git pull --rebase origin master">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Git Use">
+<meta property="og:url" content="https://physical2.github.io/rubbishBin/2025/11/24/Git-Use/index.html">
+<meta property="og:site_name" content="rubbishBin&#39;s world">
+<meta property="og:description" content="Git 备忘录 健忘患者 &gt;_&lt;  常用工作流 - 拉取 &amp; 合并 &amp; 上传注：&nbsp;&nbsp;写本地前&nbsp;&nbsp;先看远程仓库更新没有……&nbsp;“远程仓库” 默认包括 fork 后的上游仓库 &amp; master 分支 直接拉取 &#x3D; 远程仓库有更新 + 本地无改动1git pull --rebase origin master">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2025-11-24T01:14:09.000Z">
+<meta property="article:modified_time" content="2026-07-13T08:55:12.158Z">
+<meta property="article:author" content="rubbishBin">
+<meta name="twitter:card" content="summary">
+        
+              <link rel="alternate" href="/rubbishBin/atom.xml" title="rubbishBin's world" type="application/atom+xml">
+                
+                  
+                    <link rel="shortcut icon" href="/rubbishBin/favicon.png">
+                      
+                        
+                              
+<link rel="stylesheet" href="/rubbishBin/css/style.css">
+
+                                
+                                  
+<link rel="stylesheet" href="/rubbishBin/fancybox/jquery.fancybox.min.css">
+
+                                    
+                                      
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/rubbishBin/" id="logo">rubbishBin&#39;s world</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/rubbishBin/" id="subtitle">selfSaving</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/rubbishBin/">Home</a>
+        
+          <a class="main-nav-link" href="/rubbishBin/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/rubbishBin/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://Physical2.github.io/rubbishBin"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-Git-Use" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/rubbishBin/2025/11/24/Git-Use/" class="article-date">
+  <time class="dt-published" datetime="2025-11-24T01:14:09.000Z" itemprop="datePublished">2025-11-24</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      Git Use
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h2 id="Git-备忘录"><a href="#Git-备忘录" class="headerlink" title="Git 备忘录"></a>Git 备忘录</h2><hr>
+<p><em>健忘患者 &gt;_&lt;</em> </p>
+<h2 id="常用工作流-拉取-合并-上传"><a href="#常用工作流-拉取-合并-上传" class="headerlink" title="常用工作流 - 拉取 &amp; 合并 &amp; 上传"></a>常用工作流 - 拉取 &amp; 合并 &amp; 上传</h2><p><strong>注：</strong><br>&nbsp;&nbsp;<em>写本地前&nbsp;&nbsp;先看远程仓库更新没有……</em><br>&nbsp;<em>“远程仓库” 默认包括 fork 后的上游仓库 &amp; master 分支</em></p>
+<h4 id="直接拉取-远程仓库有更新-本地无改动"><a href="#直接拉取-远程仓库有更新-本地无改动" class="headerlink" title="直接拉取 &#x3D; 远程仓库有更新 + 本地无改动"></a>直接拉取 &#x3D; 远程仓库有更新 + 本地无改动</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git pull --rebase origin master</span><br></pre></td></tr></table></figure>
+
+<h4 id="覆盖拉取"><a href="#覆盖拉取" class="headerlink" title="覆盖拉取"></a>覆盖拉取</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"># 远程 master 分支强制覆盖本地 master 分支</span><br><span class="line">git fetch origin</span><br><span class="line">git reset --hard origin/master</span><br><span class="line"></span><br><span class="line"># 远程 phase3 分支覆盖本地 master 分支</span><br><span class="line">git stash   # 如果本地有更新</span><br><span class="line">git fetch origin</span><br><span class="line">git checkout -B phase3 origin/phase3 --force</span><br></pre></td></tr></table></figure>
+<p><em>fetch + merge 也行</em></p>
+<h4 id="直接上传-远程仓库无更新-本地有改动"><a href="#直接上传-远程仓库无更新-本地有改动" class="headerlink" title="直接上传 &#x3D; 远程仓库无更新 + 本地有改动"></a>直接上传 &#x3D; 远程仓库无更新 + 本地有改动</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">git add .</span><br><span class="line">git commit -m &quot;注释&quot;</span><br><span class="line">git push origin master</span><br><span class="line"># 二次上传到默认分支（master）可以直接 git push</span><br></pre></td></tr></table></figure>
+
+<h4 id="合并上传-远程仓库有更新-本地有改动"><a href="#合并上传-远程仓库有更新-本地有改动" class="headerlink" title="合并上传 &#x3D; 远程仓库有更新 + 本地有改动"></a>合并上传 &#x3D; 远程仓库有更新 + 本地有改动</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">git add .</span><br><span class="line">git commit -m &quot;注释&quot;</span><br><span class="line">git stash   # 暂存</span><br><span class="line">git pull origin master</span><br><span class="line">git stash pop</span><br><span class="line"># 手动处理冲突</span><br><span class="line"># 上传</span><br></pre></td></tr></table></figure>
+
+
+<h3 id="相关问题-解决"><a href="#相关问题-解决" class="headerlink" title="相关问题 &amp; 解决"></a>相关问题 &amp; 解决</h3><h4 id="卡在（master-REBASE-1-1）"><a href="#卡在（master-REBASE-1-1）" class="headerlink" title="卡在（master | REBASE 1&#x2F;1）"></a><strong>卡在（master | REBASE 1&#x2F;1）</strong></h4><p>&nbsp;&nbsp;出现冲突导致变基（rebase）暂停</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">git rebase</span><br><span class="line"># 或</span><br><span class="line">merge --continue</span><br></pre></td></tr></table></figure>
+
+<h4 id="远程连接超时"><a href="#远程连接超时" class="headerlink" title="远程连接超时"></a><strong>远程连接超时</strong></h4><p><em>如 HTTP 连接出现 port 443</em> </p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git remote set-url origin (+ SSH)</span><br></pre></td></tr></table></figure>
+
+
+<h3 id="End"><a href="#End" class="headerlink" title="End"></a>End</h3><p>也是很久之前的老记录了，，，<br>换了一个主题，想写了不少，但是也不知道对不对…………<br>也是没想到也会在别人的心中留下这么深的印象，好像，在改变？<br>其实还是不知道做什么。<br>好像我在做几年前就应该做的事了，可是 是哪里做错了，如果回到当初，怎么才能有那个先见之明呢？<br>当然 回不到当初。 深知在着急的、迷茫的、感慨的时候，还是会为了那个错误的选择纠结，难以避免地，，</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://physical2.github.io/rubbishBin/2025/11/24/Git-Use/" data-id="cmrj6euue0002m0ure26ze3h9" data-title="Git Use" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/rubbishBin/2025/11/24/Markdown-Use/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          Markdown Use
+        
+      </div>
+    </a>
+  
+  
+    <a href="/rubbishBin/2025/11/16/%E4%B8%BA-Python-%E9%A1%B9%E7%9B%AE%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE-CUDA-11-8-%E9%80%82%E7%94%A8%E7%9A%84-PyTorch-%E7%89%88%E6%9C%AC/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">为 Python 项目环境配置 CUDA 11.8 适用的 PyTorch 版本</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/rubbishBin/tags/Blog/" rel="tag">Blog</a></li><li class="tag-list-item"><a class="tag-list-link" href="/rubbishBin/tags/Hexo/" rel="tag">Hexo</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/rubbishBin/tags/Blog/" style="font-size: 10px;">Blog</a> <a href="/rubbishBin/tags/Hexo/" style="font-size: 10px;">Hexo</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2026/07/">七月 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/12/">十二月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/11/">十一月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/10/">十月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/09/">九月 2025</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/rubbishBin/2026/07/13/hello-world/">Hello World</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/08/Hexo-s-Themes-Use/">Hexo&#39;s Themes Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Conda-Use/">Conda Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Computer-Use/">Computer Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Python-Q-A/">Python Q&amp;A</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 rubbishBin<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/rubbishBin/" class="mobile-nav-link">Home</a>
+  
+    <a href="/rubbishBin/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/rubbishBin/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/rubbishBin/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/rubbishBin/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>

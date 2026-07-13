@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/rubbishBin/css/custom.css">
+  
+    
+      <title>
+        
+          Python Q&amp;A | 
+              rubbishBin&#39;s world
+      </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+      <meta name="description" content="Python 问题 &amp; 答疑 报错 No module named ‘numpy.core…’ 类Tip：pip or conda 安装顺序    优先 conda install conda 没有再 pip install   不要用 pip 升级 conda 安装的包 一般：科学计算类 → 用 conda；Web &#x2F; 纯 Python 包 → 用 pip  不同库出现该情况可">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Python Q&amp;A">
+<meta property="og:url" content="https://physical2.github.io/rubbishBin/2025/12/01/Python-Q-A/index.html">
+<meta property="og:site_name" content="rubbishBin&#39;s world">
+<meta property="og:description" content="Python 问题 &amp; 答疑 报错 No module named ‘numpy.core…’ 类Tip：pip or conda 安装顺序    优先 conda install conda 没有再 pip install   不要用 pip 升级 conda 安装的包 一般：科学计算类 → 用 conda；Web &#x2F; 纯 Python 包 → 用 pip  不同库出现该情况可">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2025-12-01T13:58:15.000Z">
+<meta property="article:modified_time" content="2026-07-13T08:55:12.160Z">
+<meta property="article:author" content="rubbishBin">
+<meta name="twitter:card" content="summary">
+        
+              <link rel="alternate" href="/rubbishBin/atom.xml" title="rubbishBin's world" type="application/atom+xml">
+                
+                  
+                    <link rel="shortcut icon" href="/rubbishBin/favicon.png">
+                      
+                        
+                              
+<link rel="stylesheet" href="/rubbishBin/css/style.css">
+
+                                
+                                  
+<link rel="stylesheet" href="/rubbishBin/fancybox/jquery.fancybox.min.css">
+
+                                    
+                                      
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/rubbishBin/" id="logo">rubbishBin&#39;s world</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/rubbishBin/" id="subtitle">selfSaving</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/rubbishBin/">Home</a>
+        
+          <a class="main-nav-link" href="/rubbishBin/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/rubbishBin/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://Physical2.github.io/rubbishBin"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-Python-Q-A" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/rubbishBin/2025/12/01/Python-Q-A/" class="article-date">
+  <time class="dt-published" datetime="2025-12-01T13:58:15.000Z" itemprop="datePublished">2025-12-01</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      Python Q&amp;A
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h2 id="Python-问题-答疑"><a href="#Python-问题-答疑" class="headerlink" title="Python 问题 &amp; 答疑"></a>Python 问题 &amp; 答疑</h2><hr>
+<h4 id="报错-No-module-named-‘numpy-core…’-类"><a href="#报错-No-module-named-‘numpy-core…’-类" class="headerlink" title="报错 No module named ‘numpy.core…’ 类"></a>报错 No module named ‘numpy.core…’ 类</h4><p><strong>Tip：pip or conda 安装顺序</strong>  </p>
+<ol>
+<li>优先 <code>conda install</code></li>
+<li>conda 没有再 <code>pip install</code></li>
+</ol>
+<ul>
+<li><strong>不要</strong>用 pip 升级 conda 安装的包</li>
+<li>一般：科学计算类 → 用 <code>conda</code>；Web &#x2F; 纯 Python 包 → 用 <code>pip</code></li>
+</ul>
+<p><strong>不同库出现该情况可能原因</strong></p>
+<ul>
+<li>报错库没有安装 &#x2F; 版本不完整<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">conda install numpy </span><br><span class="line"><span class="comment"># pip or conda 👆Tip</span></span><br></pre></td></tr></table></figure></li>
+<li>Python 环境冲突<br>如 <code>conda + pip 混装</code>、<code>pip 安装到了系统环境</code>、<code>python 启动的是虚拟环境</code> 等</li>
+</ul>
+<p><strong><a target="_blank" rel="noopener" href="https://blog.csdn.net/sparkleyn/article/details/90239624">情况实际解决步骤（博客链接’s 方法二）</a></strong></p>
+<ol>
+<li><p>首先将 pip 更新到最新版本</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">python <span class="literal">-m</span> pip install <span class="literal">--upgrade</span> pip</span><br><span class="line"><span class="comment"># -m pip 表示以模块方式运行 pip（等价于直接调用 pip，但保证 pip 是当前 Python 的 pip</span></span><br></pre></td></tr></table></figure>
+<p><em>在环境中执行👆指令升级的是 当前 conda 环境的 pip，不会影响 base 或系统环境</em> </p>
+</li>
+<li><p>如果当前环境存在 Numpy 版本，要先删掉</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip uninstall numpy</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>然后重新下载 Numpy 最新版本</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">pip install <span class="literal">-U</span> numpy    </span><br><span class="line"><span class="comment"># -U 等价 --upgrade</span></span><br></pre></td></tr></table></figure>
+<p><strong>--upgrade</strong><br>如果 环境里没有 numpy → 安装最新版本<br>如果 环境里已有 numpy → 升级到 PyPI 上最新版本</p>
+</li>
+</ol>
+<h2 id="End"><a href="#End" class="headerlink" title="End"></a>End</h2><p>不知道当时为什么要设置 <code>End</code> 这个 module，每次写到这反而能冷静一点</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://physical2.github.io/rubbishBin/2025/12/01/Python-Q-A/" data-id="cmrj6euuj000am0urb3ecclvy" data-title="Python Q&amp;A" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/rubbishBin/2025/12/01/Computer-Use/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          Computer Use
+        
+      </div>
+    </a>
+  
+  
+    <a href="/rubbishBin/2025/11/24/Markdown-Use/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">Markdown Use</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/rubbishBin/tags/Blog/" rel="tag">Blog</a></li><li class="tag-list-item"><a class="tag-list-link" href="/rubbishBin/tags/Hexo/" rel="tag">Hexo</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/rubbishBin/tags/Blog/" style="font-size: 10px;">Blog</a> <a href="/rubbishBin/tags/Hexo/" style="font-size: 10px;">Hexo</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2026/07/">七月 2026</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/12/">十二月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/11/">十一月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/10/">十月 2025</a></li><li class="archive-list-item"><a class="archive-list-link" href="/rubbishBin/archives/2025/09/">九月 2025</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/rubbishBin/2026/07/13/hello-world/">Hello World</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/08/Hexo-s-Themes-Use/">Hexo&#39;s Themes Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Conda-Use/">Conda Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Computer-Use/">Computer Use</a>
+          </li>
+        
+          <li>
+            <a href="/rubbishBin/2025/12/01/Python-Q-A/">Python Q&amp;A</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 rubbishBin<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/rubbishBin/" class="mobile-nav-link">Home</a>
+  
+    <a href="/rubbishBin/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/rubbishBin/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/rubbishBin/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/rubbishBin/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
